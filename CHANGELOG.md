@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.9.3-beta
+## 0.9.3
 - Μικρές διορθώσεις κειμένου: πιο καθαρή συμβουλή πτήσης, σωστότερη περιγραφή του κινητού, σωστό γένος για τον πεζοπόρο στο Σημείο Θέας. Νέα στιγμιότυπα.
 - Small text fixes: clearer gliding tip, better cellphone description, consistent gender for the hiker at Outlook Point. New screenshots.
 

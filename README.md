@@ -14,7 +14,9 @@
 | Διάλογος με τη Θεία Μέι | Συμβουλή πτήσης |
 |---|---|
 | <img src="screenshots/04-aunt-may.jpg" alt="Διάλογος με τη Θεία Μέι" width="100%"> | <img src="screenshots/05-glide-tip.jpg" alt="Συμβουλή ανεμοπορίας" width="100%"> |
-| <img src="screenshots/06-inventory.jpg" alt="Σακίδιο και μενού παύσης" width="100%"> | <img src="screenshots/02-settings.jpg" alt="Ρυθμίσεις γραφικών στα ελληνικά" width="100%"> |
+| <img src="screenshots/07-sign.jpg" alt="Πινακίδα: Μονοπάτι Λευκής Ακτής" width="100%"> | <img src="screenshots/08-shells.jpg" alt="Το παιδί με τα κοχύλια στην παραλία" width="100%"> |
+| <img src="screenshots/09-stick.jpg" alt="Το κλαδί στο σακίδιο" width="100%"> | <img src="screenshots/06-inventory.jpg" alt="Το κινητό στο σακίδιο" width="100%"> |
+| <img src="screenshots/02-settings.jpg" alt="Ρυθμίσεις γραφικών στα ελληνικά" width="100%"> | <img src="screenshots/03-intro.jpg" alt="Εισαγωγή στα ελληνικά" width="100%"> |
 
 ## 📦 Τι περιέχει
 

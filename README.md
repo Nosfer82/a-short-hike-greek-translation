@@ -5,7 +5,7 @@
 *English version below ↓*
 
 > [!NOTE]
-> Η μετάφραση έγινε με τεχνητή νοημοσύνη (AI) και πέρασε από δεύτερο έλεγχο διόρθωσης. Έχουν ελεγχθεί μέσα στο παιχνίδι ο τίτλος, τα μενού, οι ρυθμίσεις, η εισαγωγή, οι πρώτοι διάλογοι και το σακίδιο — όχι ακόμη όλο το νησί, όλα τα ψάρια και οι τίτλοι τέλους. Αν βρεις λάθος, [ανέφερέ το](#-αναφορά-προβλημάτων).
+> Η μετάφραση έγινε με τεχνητή νοημοσύνη (AI) και πέρασε από δεύτερο έλεγχο διόρθωσης. Αν βρεις κάποιο bug ή λάθος, [επικοινώνησε μαζί μου](#-αναφορά-προβλημάτων).
 
 ## 📸 Στιγμιότυπα
 
@@ -44,7 +44,6 @@
 
 ## ⚠️ Γνωστά προβλήματα
 
-- **Δεν έχουν ελεγχθεί ακόμα όλες οι οθόνες:** έχουν ελεγχθεί ο τίτλος, τα μενού, οι ρυθμίσεις, η εισαγωγή, οι πρώτοι διάλογοι και το σακίδιο. Δεν έχουν ελεγχθεί ακόμα όλες οι περιοχές, το ψάρεμα, οι αγώνες και οι τίτλοι τέλους.
 - **Μονάδα μήκους ψαριών:** το `cm` είναι ενσωματωμένο στον κώδικα του παιχνιδιού.
 
 ## 🐞 Αναφορά προβλημάτων
@@ -62,7 +61,7 @@
 An unofficial, free **Greek translation** for **A Short Hike** (Windows, Steam). It adds **Greek as a separate language** in the settings, with an original 16px Greek pixel font matching the game's style and full 3-gender agreement. It changes no game file.
 
 > [!NOTE]
-> The translation was made with AI and went through a second proofreading pass. Title, menus, settings, intro, first dialogues and inventory have been visually checked in-game; the rest of the island, fishing and credits have not all been checked yet. Please [report mistakes](#-reporting-issues).
+> The translation was made with AI and went through a second proofreading pass. If you find a bug or a mistake, please [get in touch](#-reporting-issues).
 
 **Contents:** all **3,965** base texts plus **56** Greek gender variants (**4,021** entries) covering dialogue, signs, items, fish, achievements, menus, settings and credits, plus the original **HikePixelGreek** pixel font (SIL OFL 1.1). Includes a clean-exit fix for the Unity 2021.3 x86 + BepInEx shutdown hang. **Tested on** build **20289045**.
 
@@ -78,7 +77,7 @@ The `.zip` includes [BepInEx](https://github.com/BepInEx/BepInEx) (5.4.23.6, **x
 1. Close the game and delete the folder `BepInEx\plugins\AShortHikeGreek`.
 2. If you have no other mods, also delete the `BepInEx` folder and the files `winhttp.dll`, `doorstop_config.ini` and `.doorstop_version`. Without the mod, the game falls back cleanly to English.
 
-**Known problems:** only the title, menus, settings, intro, early dialogues and inventory have been checked in-game so far; fish length unit `cm` is hardcoded in the game code.
+**Known problems:** the fish length unit `cm` is hardcoded in the game code.
 
 ### 🐞 Reporting issues
 Open an **[Issue](../../issues)** with the text you saw, where you saw it and what it should say. A screenshot helps a lot. If Greek does not appear at all, please attach `BepInEx\LogOutput.log`.
